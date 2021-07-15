@@ -4,10 +4,10 @@ A tensor network library in python
 
 * [Installation](https://github.com/CaoRX/CTL/wiki/Installation)
 
-* Quick-start
+* [Quick-start](https://github.com/CaoRX/CTL/wiki/Quick-start)
 
-* Document
+* [Document](https://github.com/CaoRX/CTL/wiki/Document)
 
-* License
+* [License](https://github.com/CaoRX/CTL/wiki/License)
 
-* Authors
+* [Authors](https://github.com/CaoRX/CTL/wiki/Authors)
