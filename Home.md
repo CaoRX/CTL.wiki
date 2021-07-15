@@ -2,7 +2,7 @@
 
 A tensor network library in python
 
-* Installation
+* [Installation](https://github.com/CaoRX/CTL/wiki/Installation)
 
 * Quick-start
 
