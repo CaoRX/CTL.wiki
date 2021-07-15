@@ -1,6 +1,6 @@
 # CTL
 
-A tensor network library in python
+A tensor network library in python, aiming at both educational and research usages.
 
 * [Installation](https://github.com/CaoRX/CTL/wiki/Installation)
 
